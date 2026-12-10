@@ -122,8 +122,6 @@ snake-game/
 
 ## What Junior Developers Can Learn From Building This Game
 
-This project is a goldmine for beginners. Here's exactly what you could learn by studying or recreating it:
-
 1. The Game Loop (the heart of every game)
 You'll understand the classic Event → Update → Draw cycle:
 ```python
